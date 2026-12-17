@@ -8,6 +8,10 @@ argument-hint: 'repository, issue or PR number, change to deliver, optional bran
 
 Use `git` for local repository operations and `gh` for GitHub operations. Complete only the stages the user requested. For read-only requests, skip local delivery steps and make no changes. A pull request requires a committed, pushed branch.
 
+## Issue closure safety
+
+Use neutral wording in commit messages and PR titles and bodies. Reference issues with plain references such as `#123`; do not use GitHub auto-close keywords (`close`, `closes`, `closed`, `fix`, `fixes`, `fixed`, `resolve`, `resolves`, or `resolved`) in issue-closing syntax.
+
 ## Repository identity
 
 The Experience Builder framework and extensions are separate repositories:
